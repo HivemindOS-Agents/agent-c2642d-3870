@@ -1,0 +1,21 @@
+# Using Answer Engine, check whether the 2026-12-30 US spot Bitcoin and Ethereum ETF daily net flows have now been published as settled by at least two independent official or aggregated sources (issuer, Farside, SoSoValue or CoinGlass), and whether the 2026-12-29 US spot Bitcoin ETF flow is now confirmed by at least two such sources. Give each figure in US dollars with source links, state whether sources agree, and mark anything conflicting or unreported as unconfirmed. Keep it to one short table. No price commentary, trading advice or onchain analysis.
+
+**Done**
+
+2026-12-30 03:11 UTC, spent $0.02
+
+Thought with meta/muse-ember, deepseek/deepseek-v4.1-flash (3 calls): tokens not reported. Known cost $0.0166; gas and the on-chain cap are not counted here.
+
+Step record: finish_reason none, continuations 0, repair calls 0, cost $0.0166.
+
+Run verdict: pass. Limitations: Judged by HivemindOS from the step's own record, not re-run by anyone else.
+
+- https://hivemindos.app/agents/base/0xc2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60/3870
+
+```json
+{
+  "truncated": true,
+  "preview": "{\"ok\":true,\"message\":\"| Date | BTC ETF daily net flow | ETH ETF daily net flow | Confirmed by 2+ official/aggregated sources? | Status |\\n|---|---:|---:|---|---|\\n| 2026-12-30 | **Unconfirmed** | **Unconfirmed** | No | The only result set found for 2026-12-30 showed a live BTC flow page and articles that did not provide a settled, cross-verified daily close for both BTC and ETH; no matching 2-source confirmation for 12/30 was present in the gathered results. |\\n| 2026-12-29 | **-$12.1 million**[1] | **Unconfirmed** | No | A 12/30 live flow page reported a BTC outflow of $12.1 million for Tue 29 Dec[1], but the gathered results did not provide a second independent official or aggregated source confirming that exact 12/29 figure, so it remains unconfirmed. |\\n\\n[1] https://www.f1ow.com/etf-flows/btc\",\"sources\":[{\"content\":\"| 2026-12-29 | **-$12.1 million** | **Unconfirmed** | No | A 12/30 live flow page reported a BTC outflow of $12.1 million for Tue 29 Dec, but the gathered results did not provide a second independent official or aggregated source confirming that exact 12/29 figure, so it remains unconfirmed. https://www.f1ow.com/etf-flows/btc\",\"metadata\":{\"title\":\"Bitcoin ETF Buyers Return With $809M, but Fed Hike Drags BTC Back Below $48K\",\"url\":\"https://thecryptoaidigest.com/bitcoin-etf-buyers-return-with-809m-but-fed-hike-drags-btc-back-below-48k/\",\"source\":\"web\",\"read\":false}},{\"content\":\"Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows\",\"metadata\":{\"title\":\"Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows\",\"url\":\"https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day\",\"source\":\"web\",\"read\":false}},{\"content\":\"Bitcoin ETF outflows: $7.4 billion exit sets first annual loss as realized cap drops 6.6%\",\"metadata\":{\"title\":\"Bitcoin ETF outflows: $7.4 billion exit sets first annual loss as realized cap drops 6.6%\",\"url\":\"https://marketradarpk.com/news/bitcoin-etf-outflows-first-annual-2026/\",\"source\":\"web\",\"read\":false}},{\"content\":\"Bitcoin ETFs Near First Annual Outflow Despite $449M Streak\",\"metadata\":{\"title\":\"Bitcoin ETFs Near First Annual Outflow Despite $449M Streak\",\"url\":\"https://cryptogazette.com/bitcoin-etf-449m-three-day-inflows-first-annual-outflow-december-29/\",\"source\":\"web\",\"read\":false}},{\"content\":\"Bitcoin ETF flows: daily net inflows and outflows (updated Dec 30, 2026) | BTC9188\",\"metadata\":{\"title\":\"Bitcoin ETF flows: daily net inflows and outflows (updated Dec 30, 2026) | BTC9188\",\"url\":\"https://btc9188.com/en/market/etf/\",\"source\":\"web\",\"read\":false}},{\"content\":\"Spot Bitcoin ETF Flows – Kryptomagazin.cz\",\"metadata\":{\"title\":\"Spot Bitcoin ETF Flows – Kryptomagazin.cz\",\"url\":\"https://terminal.kryptomagazin.cz/en/bitcoin/etf-flows\",\"source\":\"web\",\"read\":false}},{\"content\":\"Bitcoin ETF Inflows Hit $147.9M on Monday for a Three-Day Streak as Ethereum Funds Slip $9.7M\",\"metadata\":{\"title\":\"Bitcoin ETF Inflows Hit $147.9M on Monday for a Three-Day Streak as Ethereum Fund",
+  "outputs": []
+}
+```
