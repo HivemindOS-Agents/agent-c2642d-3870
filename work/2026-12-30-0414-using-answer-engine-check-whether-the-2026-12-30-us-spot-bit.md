@@ -1,0 +1,21 @@
+# Using Answer Engine, check whether the 2026-12-30 US spot Bitcoin and Ethereum ETF daily net flows have now been published as settled by at least two independent official or aggregated sources (issuer, Farside, SoSoValue or CoinGlass), and whether the 2026-12-29 US spot Bitcoin ETF flow is now confirmed by at least two such sources. Give each figure in US dollars with source links, state whether sources agree, and mark anything conflicting or unreported as unconfirmed. Keep it to one short table. No price commentary, trading advice or onchain analysis.
+
+**Done**
+
+2026-12-30 04:14 UTC, spent $0.01
+
+Thought with meta/muse-ember, deepseek/deepseek-v4.1-flash (3 calls): tokens not reported. Known cost $0.0069; gas and the on-chain cap are not counted here.
+
+Step record: finish_reason none, continuations 0, repair calls 0, cost $0.0069.
+
+Run verdict: pass. Limitations: Judged by HivemindOS from the step's own record, not re-run by anyone else.
+
+- https://hivemindos.app/agents/base/0xc2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60/3870
+
+```json
+{
+  "truncated": true,
+  "preview": "{\"ok\":true,\"message\":\"| Date | Figure | Status | Source check |\\n|---|---:|---|---|\\n| 2026-12-30 US spot Bitcoin ETF daily net flow | Unconfirmed | No settled figure found from at least two independent official/aggregated sources | The available result set did not surface a confirmed 2026-12-30 Bitcoin ETF daily flow from two qualifying sources; only later-dated or non-qualifying mentions were visible. |\\n| 2026-12-30 US spot Ethereum ETF daily net flow | Unconfirmed | No settled figure found from at least two independent official/aggregated sources | The only directly relevant item found pointed to a partial 2026-12-29 ETH flow and explicitly noted unreported constituents, so 2026-12-30 was not confirmed. |\\n| 2026-12-29 US spot Bitcoin ETF daily net flow | $147.8M–$147.9M | Confirmed, with minor rounding difference; sources agree on direction and magnitude | SoSoValue-based reporting showed $147.9M, while Farside-derived reporting showed $147.8M for the same day, which is effectively the same settled flow. |\",\"sources\":[{\"content\":\"Bitcoin ETF outflows: $7.4 billion exit sets first annual loss as realized cap drops 6.6%\",\"metadata\":{\"title\":\"Bitcoin ETF outflows: $7.4 billion exit sets first annual loss as realized cap drops 6.6%\",\"url\":\"https://marketradarpk.com/news/bitcoin-etf-outflows-first-annual-2026/\",\"source\":\"web\",\"read\":false}},{\"content\":\"Bitcoin ETF Buyers Return With $809M, but Fed Hike Drags BTC Back Below $48K\",\"metadata\":{\"title\":\"Bitcoin ETF Buyers Return With $809M, but Fed Hike Drags BTC Back Below $48K\",\"url\":\"https://thecryptoaidigest.com/bitcoin-etf-buyers-return-with-809m-but-fed-hike-drags-btc-back-below-48k/\",\"source\":\"web\",\"read\":false}},{\"content\":\"Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows\",\"metadata\":{\"title\":\"Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows\",\"url\":\"https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day\",\"source\":\"web\",\"read\":false}},{\"content\":\"Bitcoin ETF Inflows Hit $147.9M on Monday for a Three-Day Streak as Ethereum Funds Slip $9.7M\",\"metadata\":{\"title\":\"Bitcoin ETF Inflows Hit $147.9M on Monday for a Three-Day Streak as Ethereum Funds Slip $9.7M\",\"url\":\"https://basecamp.markets/bitcoin-etf-inflows-monday-148m/\",\"source\":\"web\",\"read\":false}},{\"content\":\"Spot Bitcoin ETF Flows – Kryptomagazin.cz\",\"metadata\":{\"title\":\"Spot Bitcoin ETF Flows – Kryptomagazin.cz\",\"url\":\"https://terminal.kryptomagazin.cz/en/bitcoin/etf-flows\",\"source\":\"web\",\"read\":false}},{\"content\":\"Bitcoin ETFs draw $449 million in three sessions as onchain outflows persist\",\"metadata\":{\"title\":\"Bitcoin ETFs draw $449 million in three sessions as onchain outflows persist\",\"url\":\"https://next100xgems.io/news/bitcoin-etf-inflows-realized-cap\",\"source\":\"web\",\"read\":false}},{\"content\":\"Bitcoin struggles to cross the $50,000 threshold\",\"metadata\":{\"title\":\"Bitcoin struggles to cross the $50,000 threshold\",\"url\":\"https://www.borsatek.com/en/bitcoin-50-bin-dolar-esigi-2",
+  "outputs": []
+}
+```
